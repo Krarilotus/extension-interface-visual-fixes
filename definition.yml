@@ -1,6 +1,6 @@
 name: interface-visual-fixes
 display-name: Interface and Visual Fixes
-version: 0.2.2
+version: 0.2.3
 author: Krarilotus, Monsterfish
 type: module
 dependencies:
