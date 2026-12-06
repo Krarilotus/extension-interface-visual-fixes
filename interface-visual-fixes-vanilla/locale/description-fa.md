@@ -1,0 +1,3 @@
+# Interface and Visual Fixes Vanilla
+
+Interface and Visual Fixes با همهٔ گزینه‌ها خاموش: تا وقتی گزینه‌ای را در شخصی‌سازی‌ها روشن نکنید، بازی مانند بدون این ماژول اجرا می‌شود.
