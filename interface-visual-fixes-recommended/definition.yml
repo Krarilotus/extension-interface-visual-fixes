@@ -1,0 +1,16 @@
+name: interface-visual-fixes-recommended
+display-name: Interface and Visual Fixes Recommended
+author: Krarilotus, Monsterfish
+version: 1.0.0
+type: plugin
+game:
+- SHC==1.41
+- SHCE==1.41
+family:
+- name: interface-visual-fixes
+meta:
+  version: 1.0.0
+dependencies:
+  framework: ^3.0.8
+  frontend: '>=1.0.17 <2.0.0'
+  interface-visual-fixes: ^0.2.3

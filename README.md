@@ -135,6 +135,13 @@ order. If that point is changed or the game function is not found, Ghost
 Objects stays off with a warning in the log and the other fixes still install. The repair
 is not yet confirmed in game.
 
+## Vanilla and Recommended
+
+Two plugins in this repository form the Interface and Visual Fixes family in the
+launcher: `interface-visual-fixes-recommended` (offered first) switches on all eight
+fixes with the Ghost Objects interval at 10, `interface-visual-fixes-vanilla` keeps
+everything off.
+
 ## Validation
 
 Native screenshots come from an isolated SHC 1.41 test installation with UCP3.0.7,

@@ -1,0 +1,34 @@
+meta:
+  version: 1.0.0
+config-sparse:
+  modules:
+    interface-visual-fixes:
+      config:
+        lobby-map-descriptions:
+          contents:
+            suggested-value: true
+        lobby-load:
+          contents:
+            suggested-value: true
+        clear-unique-building-preview:
+          contents:
+            suggested-value: true
+        building-preview-during-camera-movement:
+          contents:
+            suggested-value: true
+        distinct-dead-tree-sprites:
+          contents:
+            suggested-value: true
+        tower-door-height:
+          contents:
+            suggested-value: true
+        cliff-texture-direction:
+          contents:
+            suggested-value: true
+        ghost-objects:
+          contents:
+            suggested-value: true
+        ghost-objects-interval:
+          contents:
+            suggested-value: 10
+  plugins: {}
